@@ -6,7 +6,7 @@ settings:
 
 overrides:
   gravixlayer: ^0.1.62
-  '@tensorlakeai/tensorlake': 0.5.165
+  '@tensorlakeai/tensorlake': 0.6.6
   ink>es-toolkit: 1.53.0
 
 importers:
@@ -62,8 +62,8 @@ importers:
         specifier: ^0.1.46
         version: 0.1.46(@computesdk/daytona@1.7.85(@opentelemetry/api@1.10.0)(bufferutil@4.2.0)(utf-8-validate@6.0.6))(@computesdk/e2b@1.7.97)(@computesdk/modal@1.9.54)(bufferutil@4.2.0)(utf-8-validate@6.0.6)
       '@computesdk/bead':
-        specifier: ^0.1.6
-        version: 0.1.6
+        specifier: ^0.2.3
+        version: 0.2.3
       '@computesdk/beam':
         specifier: ^0.3.48
         version: 0.3.48(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@6.0.6)
@@ -209,8 +209,8 @@ importers:
         specifier: ^0.3.46
         version: 0.3.46(bufferutil@4.2.0)(utf-8-validate@6.0.6)
       '@computesdk/novita':
-        specifier: ^0.0.40
-        version: 0.0.40
+        specifier: ^0.0.45
+        version: 0.0.45
       '@computesdk/offstage':
         specifier: ^1.0.13
         version: 1.0.13
@@ -293,8 +293,8 @@ importers:
         specifier: ^2.4.0
         version: 2.4.0(@opentelemetry/api@1.10.0)(bufferutil@4.2.0)(utf-8-validate@6.0.6)
       '@electric-sql/pglite':
-        specifier: ^0.5.17
-        version: 0.5.17
+        specifier: ^0.6.4
+        version: 0.6.4
       '@google-cloud/storage':
         specifier: ^9.0.0
         version: 9.0.0
@@ -306,13 +306,13 @@ importers:
         version: 0.13.0
       '@storagesdk/adapters':
         specifier: ^0.13.0
-        version: 0.13.0(@aws-sdk/client-s3@3.1181.0)(@aws-sdk/lib-storage@3.1181.0(@aws-sdk/client-s3@3.1181.0))(@aws-sdk/s3-presigned-post@3.1181.0)(@aws-sdk/s3-request-presigner@3.1181.0)(@azure/storage-blob@12.34.0)(@google-cloud/storage@9.0.0)(@tigrisdata/storage@3.26.0)(@vercel/blob@2.9.0)(tensorlake@0.5.165(bufferutil@4.2.0)(utf-8-validate@6.0.6))
+        version: 0.13.0(@aws-sdk/client-s3@3.1181.0)(@aws-sdk/lib-storage@3.1181.0(@aws-sdk/client-s3@3.1181.0))(@aws-sdk/s3-presigned-post@3.1181.0)(@aws-sdk/s3-request-presigner@3.1181.0)(@azure/storage-blob@12.34.0)(@google-cloud/storage@9.0.0)(@tigrisdata/storage@3.26.0)(@vercel/blob@3.0.1)(tensorlake@0.6.6(bufferutil@4.2.0)(utf-8-validate@6.0.6))
       '@storagesdk/core':
         specifier: ^0.5.0
         version: 0.5.0
       '@superserve/sdk':
-        specifier: ^0.13.0
-        version: 0.13.0
+        specifier: ^0.15.0
+        version: 0.15.0
       '@tenkicloud/sandbox':
         specifier: ^1.9.0
         version: 1.9.0(bufferutil@4.2.0)(utf-8-validate@6.0.6)
@@ -320,11 +320,11 @@ importers:
         specifier: ^3.26.0
         version: 3.26.0
       '@vercel/blob':
-        specifier: ^2.9.0
-        version: 2.9.0
+        specifier: ^3.0.1
+        version: 3.0.1
       '@vercel/sandbox':
-        specifier: ^4.1.0
-        version: 4.1.0
+        specifier: ^5.4.1
+        version: 5.4.1
       computesdk:
         specifier: ^4.1.25
         version: 4.1.25
@@ -344,11 +344,11 @@ importers:
         specifier: ^0.1.62
         version: 0.1.62(@opentelemetry/api@1.10.0)
       microsandbox:
-        specifier: ^0.7.16
-        version: 0.7.16
+        specifier: ^0.8.7
+        version: 0.8.7
       modal:
-        specifier: ^0.11.2
-        version: 0.11.2
+        specifier: ^0.12.1
+        version: 0.12.1
       novita-sandbox:
         specifier: ^2.1.5
         version: 2.1.5
@@ -371,8 +371,8 @@ importers:
         specifier: ^1.17.0
         version: 1.17.0
       tensorlake:
-        specifier: 0.5.165
-        version: 0.5.165(bufferutil@4.2.0)(utf-8-validate@6.0.6)
+        specifier: 0.6.6
+        version: 0.6.6(bufferutil@4.2.0)(utf-8-validate@6.0.6)
     devDependencies:
       '@changesets/cli':
         specifier: ^2.31.1
@@ -756,6 +756,10 @@ packages:
   '@bcoe/v8-coverage@0.2.3':
     resolution: {integrity: sha512-0hYQ8SB4Db5zvZB4axdMHGwEaQjkZzFjQiN9LVYvIFB2nSUHW9tYpxWriPrWDASIxiaXax83REcLxuSdnGPZtw==}
 
+  '@beadrun/sdk@0.2.2':
+    resolution: {integrity: sha512-vCws5Z3VIgOJfR/GiIzIqNzlw3QXyKcKFQdOm5QKv/FiolcnIWeSZLZ1LpJZPdP70ymzhMl6hg8gcysdm3mVXw==}
+    engines: {node: '>=22.19.0'}
+
   '@beamcloud/beam-js@1.1.6':
     resolution: {integrity: sha512-Cy+0hd9hztfH647yDYD/5f0rA3TdVe0DHRZhniMYn3K+THZkzhESz8HCY6CW2HsMuZH3DMce/JGVv7uhs5yOmQ==}
     peerDependencies:
@@ -917,8 +921,8 @@ packages:
   '@computesdk/arker@0.1.46':
     resolution: {integrity: sha512-rCArzrXiLoICHyQL754Ymoa1GLYEO3xvBlqTdDiO+YOfqqmAx3GQK9eg3w/BNbZWPQYmSqlS4S2a7KShE5U1QQ==}
 
-  '@computesdk/bead@0.1.6':
-    resolution: {integrity: sha512-17V5cTGK3oLRbKuwS/1ypNU8G+cQarAS6GzvjmnR/Esp7yd7td4KRy5U1HMyMqsfe7fVUv92PWEkqVqv9CrDCA==}
+  '@computesdk/bead@0.2.3':
+    resolution: {integrity: sha512-VCSv1Qh4kJfEsseSpsM0fN6bZe84hKRkChXYEtg4jaoajuhm94NtdpRxu/TQzxD2PN7nWLBRGUo4sFZ4r6LoVQ==}
 
   '@computesdk/beam@0.3.48':
     resolution: {integrity: sha512-BK+LnkNWqRhBO7gd0Y5wJKrqUtV48tnkW+UxyXmvdjnUDQ0p5n2OMxIxh0HQCYMLKKzFK4fRgB2CVztfeZGjVQ==}
@@ -1086,8 +1090,8 @@ packages:
   '@computesdk/notte@0.3.46':
     resolution: {integrity: sha512-v5fH9aoSPuUCN3LVljxqQGEFeMd70jFIu6tJQsZDxdQUW420M8D4XcGt511qg7nrjW/QQc2fn3hQMyBI7jJhTg==}
 
-  '@computesdk/novita@0.0.40':
-    resolution: {integrity: sha512-iZciwpDBWEm8Eq7I8JanKpwBlXDZAzLlRa1C4qbOqk0/RdsAw6pDWgXPNYQcN4J67HxPyO0U0toOZY1WHbJaYA==}
+  '@computesdk/novita@0.0.45':
+    resolution: {integrity: sha512-y6yDMQbkzXqmoDNtDz3yEde58v5bg8ZgpAF6jyJxlmyARHh4mQ+UtpKXM0esev2Lm4lN+aED0yzHpHb0qZ2gIA==}
     engines: {node: '>=20'}
 
   '@computesdk/offstage@1.0.13':
@@ -1124,6 +1128,9 @@ packages:
 
   '@computesdk/provider@2.1.47':
     resolution: {integrity: sha512-gmZRfJDCkXeSN5DacP52c00dnFhSoyh2vciS/8bTOfxo/1HLJTwdGnH7dgeO31pk0KZgn4ymGOxI4NVK1jnK6w==}
+
+  '@computesdk/provider@2.1.48':
+    resolution: {integrity: sha512-i21fFVWDOj3pw3zuEYQkdcJeGMU0iB/C/1wiE4ggVZ8tqXh/Lbk4qC/XDTN0GcBt23R5q6ZSvr+wKHLGPj8NeA==}
 
   '@computesdk/quilt@1.0.41':
     resolution: {integrity: sha512-Lr0IvsmLN7SasolldZXPOIrqsI6+01ArUapPNW51n7vtl0s9pK8bc5NWilPnin3kNgAqzLQ6pkT49F58f/fSxw==}
@@ -1280,8 +1287,8 @@ packages:
     resolution: {integrity: sha512-OzhVg7KXbNLyt6mx/bcsnJwhhKCBM0G9TCFe4Wwu/O9dBzMnSIQCK/4WJbO//xEFAGXadJGVpME5m9ZQ5DNd5A==}
     engines: {node: '>=22'}
 
-  '@electric-sql/pglite@0.5.17':
-    resolution: {integrity: sha512-8SvKjiUjaU+0O0dbxjOfN+jXz14TEqDWbwDkYOW1aQ11y/ph2JvFVI27ABBo5nfw+ZfSqy4hKCNlbnbB1TDE+g==}
+  '@electric-sql/pglite@0.6.4':
+    resolution: {integrity: sha512-iRuBmkwJ0/vjJ9YQDJC1kk5s1eZI+hiNE9bvLXF7FaO0nvLyYc31l4sek+oDmBkBYz8rJp/XK6gg3SnTdNs0vQ==}
 
   '@esbuild/aix-ppc64@0.21.5':
     resolution: {integrity: sha512-1SDgH6ZSPTlggy1yI6+Dbkiz8xzpHJEVAlF/AM1tHPLsf5STom9rwtjE4hKAF20FfXXNTFqEYXyJNWh1GiZedQ==}
@@ -1970,15 +1977,12 @@ packages:
   '@manypkg/get-packages@1.1.3':
     resolution: {integrity: sha512-fo+QhuU3qE/2TQMQmbVMqaQ6EWbMhi4ABWP+O4AM1NqPBuy0OrApV5LO6BrrgnhtAHS2NH6RrVk9OL181tTi8A==}
 
-  '@microsandbox/core@0.8.5':
-    resolution: {integrity: sha512-HaEK2CQru1TRXLkO6grY5FP3nBOhsXCn1PyKKqejTi24cNfxaYKRyL7sl/cth+g/OivdCu247DODk0QJUfmKIA==}
+  '@microsandbox/core@0.8.7':
+    resolution: {integrity: sha512-vGLE6QFrRMfXhGrTq8VOzXq0iB+gIGi+ZjRgoDJm07ZeevHhUxiTI+6L/lTA2Tlg3jn2OH0KU/lvBYg1Hv8fYg==}
     engines: {node: '>= 22'}
 
-  '@microsandbox/types@0.7.16':
-    resolution: {integrity: sha512-T6u/KpX6NJ558uMykhZpM++4XxaUg/zT/5X7dFBp0EZmlygGOIENajQxvls/60nCoWcrs2jce7W7OvKWVB1qnw==}
-
-  '@microsandbox/types@0.8.5':
-    resolution: {integrity: sha512-SMVbyDX11dd2u8a5yslfO2FGoTH8lI4ZCb6Xo8EsFO5y4U9ezLWF4fernXMQgCWm3LXysqXm8pP5q+/uH0ZUuA==}
+  '@microsandbox/types@0.8.7':
+    resolution: {integrity: sha512-77TsPfYdFsykIQlgHOeWbbWCpM/qrNAqQzH1lsYtnKuCom05qC5eqeQu9Ivknz0iUWtRZ5bk2wzpc4HOsAz3pQ==}
 
   '@miosa/sdk@3.17.0':
     resolution: {integrity: sha512-TbStgdIGdhbRMixGEV2M4s8xaR36RHydtRbUTQTIecpDt/s2MK0ZlW8HL/xZMY9n0MwKLzjXqazZHP/9UhD4ow==}
@@ -2778,72 +2782,43 @@ packages:
     resolution: {integrity: sha512-v4Ya5h4Ulc5yj+FO0iNCm05hvc1UvvFJxT/e44Ip/WcXMHpHAAQioOGG+S89iKJ+YXywRhCjwz0S2141gH/agA==}
     engines: {node: '>=20'}
 
-  '@superradcompany/microsandbox-darwin-arm64@0.7.16':
-    resolution: {integrity: sha512-CVfS/ABvHXVkPhdOqQT7vHn8VuanYkS95hUBapFtKg91r89a7G6Bnc/n3ZJm1NqbbeuiLa30Tdku112WCHzu1w==}
+  '@superradcompany/microsandbox-darwin-arm64@0.8.7':
+    resolution: {integrity: sha512-tsbVCIAavAnK61krHx5Ayc27n1GarkvB8kU/MSNuDj/ZpXNtwxHq+65aGP2QZP2BhuX7arX037j7rD43UB358w==}
     engines: {node: '>= 22'}
     cpu: [arm64]
     os: [darwin]
 
-  '@superradcompany/microsandbox-darwin-arm64@0.8.5':
-    resolution: {integrity: sha512-Ws0GpqEQezo00G0Trbh3dskbF7xksf5GRUCwjHGLAoPWv4tF71qgTsFb55XPDBuoe2PsQwXqW6ufbWoQAJS6jQ==}
-    engines: {node: '>= 22'}
-    cpu: [arm64]
-    os: [darwin]
-
-  '@superradcompany/microsandbox-linux-arm64-gnu@0.7.16':
-    resolution: {integrity: sha512-Qg1jA61ymatA1svOpyjdk6svN7dTnAzfO6yWBuLn81u30IJ4hLlTtSwexTyZdwa1IHzL4U2H/314h+Z1sCFo/A==}
+  '@superradcompany/microsandbox-linux-arm64-gnu@0.8.7':
+    resolution: {integrity: sha512-CqY5RzgTj0MoPYcTiXIXnOTgoJznK5sxZfmpVN12FDLIgqva2gcsy9Weg+AWVNXm7dr1cjKSN65q2v96e5zqJg==}
     engines: {node: '>= 22'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@superradcompany/microsandbox-linux-arm64-gnu@0.8.5':
-    resolution: {integrity: sha512-RbfLEb3Hz1d79a7JpsyhFBt9MwbnCl/afzQdE7U5dzaTIhvcO+JUNvgrAruL2n/lxRpw8f40rROMfph8DYVYiw==}
-    engines: {node: '>= 22'}
-    cpu: [arm64]
-    os: [linux]
-    libc: [glibc]
-
-  '@superradcompany/microsandbox-linux-x64-gnu@0.7.16':
-    resolution: {integrity: sha512-K/Odpa+tUXIhKrPk5PqmpaUqeiL6VPlD0QfzVz8fDqzaS6SFVZ8JIVK2QS9J0/2s6b5kVlgRb59FGXi8vHLNCA==}
+  '@superradcompany/microsandbox-linux-x64-gnu@0.8.7':
+    resolution: {integrity: sha512-WI8Qii0IhimMJ0Dj3BZnr77XbsSRpkekGFxTOsqTBmhvN/OPTpaXqDcCix3TVrMa9UxzWGSbjkS29V1ROl7O+g==}
     engines: {node: '>= 22'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@superradcompany/microsandbox-linux-x64-gnu@0.8.5':
-    resolution: {integrity: sha512-skMPS18ZF11oEbiZw24fjvf8X2X2KeJPQPXRliJ8GEQShlKMgPlTXg1gBBfRUoUu2c/JsE35LgUZgm+qdkeh/g==}
-    engines: {node: '>= 22'}
-    cpu: [x64]
-    os: [linux]
-    libc: [glibc]
-
-  '@superradcompany/microsandbox-win32-arm64-msvc@0.7.16':
-    resolution: {integrity: sha512-LmRB1go0Ra6kq0FAYU4aFT1t2kcGG9JhEQl1S9NvcpRxeC/JhR8B/ObSci5ssZKZRTfYw+B8MA9ya86e8Uw4Ew==}
+  '@superradcompany/microsandbox-win32-arm64-msvc@0.8.7':
+    resolution: {integrity: sha512-jd3Z7UGrUeXxhjBANiC01JUkGHvresI9Jly1C/Qpm3FWrMgudb5CgV9ne8jJnDvwB7WPpXRXwJYFslTQKXhegg==}
     engines: {node: '>= 22'}
     cpu: [arm64]
     os: [win32]
 
-  '@superradcompany/microsandbox-win32-arm64-msvc@0.8.5':
-    resolution: {integrity: sha512-GHpSqcTuvf25ztytJBRdGtqXFHgTwC+/I+4JGWUfmk60foSuk3u3hQSa/Pnfvt1RIYZDUbf+cCQPylW8d8ewKA==}
-    engines: {node: '>= 22'}
-    cpu: [arm64]
-    os: [win32]
-
-  '@superradcompany/microsandbox-win32-x64-msvc@0.7.16':
-    resolution: {integrity: sha512-1YU3niRWf+MOt8DqUCd0EnOD1L+xmta62gXXTlm0hjpgQmokPRP2ysMH0U7RxYNayv1OBavE6eo2V/1KH7esGw==}
-    engines: {node: '>= 22'}
-    cpu: [x64]
-    os: [win32]
-
-  '@superradcompany/microsandbox-win32-x64-msvc@0.8.5':
-    resolution: {integrity: sha512-dwvWtGIExpuKt3K+MvtYohZjhHqCqEiKNOxUrBn1eH8T0DcsMZyBWcID8mTXcU0si72izKCDturlYtwlj+n6Jg==}
+  '@superradcompany/microsandbox-win32-x64-msvc@0.8.7':
+    resolution: {integrity: sha512-pnu6CwMkp/NBDsLK2W+BesRGTjvnO+q8IPwntYM63BcpgjdJmXK35AYbl7Se4Mltx3b/QNV4PXrOJYvT3vmMWQ==}
     engines: {node: '>= 22'}
     cpu: [x64]
     os: [win32]
 
   '@superserve/sdk@0.13.0':
     resolution: {integrity: sha512-6yiLyK64py5hhLOscg5JPvnQDdpPTwqCQTGokqihBcKOyTaeZ/MP2G43GHhps2Bx1z4pY+epoaWuTQQf52QNYQ==}
+
+  '@superserve/sdk@0.15.0':
+    resolution: {integrity: sha512-NX9rCbU0yryum5GLqshe+hrVlCIQg7C9Xz9Z3cWkQlKk08h9cOQqFXoI6xYd7CMJKF2SAromJxABvTsAVbiBpg==}
 
   '@tangle-network/agent-core@1.0.7':
     resolution: {integrity: sha512-gtmU++oq+9I8OHGUFDa4lAA4MPd8rvEM7tbTRYR/hiuVcqRj7Co7kvaY39pM0UjR6ngMXGWDHFCpXCYqGDtUNw==}
@@ -2883,48 +2858,48 @@ packages:
     resolution: {integrity: sha512-TMNwPL9hgqps+RJpZ6gdpBz9j3E4WrD/9FJ1BQYdPX1St8tniKTr8dywkJv9FMZbYp+KOEcyBTWY9H6macpS7A==}
     engines: {node: '>=22'}
 
-  '@tensorlakeai/native-darwin-arm64@0.5.165':
-    resolution: {integrity: sha512-XeOmn0uCc0lJYWpndMMsHp9T5zxGnbJOdKX9Q67oDDyq1APII7u83dQKl6Qmkkn0qYkmSCP/qS72vdvT1crjOg==}
+  '@tensorlakeai/native-darwin-arm64@0.6.6':
+    resolution: {integrity: sha512-7WBg63G4AX+RHauDHrezCRbpxSMi5gkgvSsd3k+0X+N/PTMr0mnDB1MQDaF0O2eURbgZB/L2Bb/t8hBF+lV4yg==}
     engines: {node: '>=22.0.0'}
     cpu: [arm64]
     os: [darwin]
 
-  '@tensorlakeai/native-linux-arm64-gnu@0.5.165':
-    resolution: {integrity: sha512-sSMycDAi/ufguVvr1af1AVN4/rcJmFJLo0WfM+/KGur8MYCLiCKP0b/TqCmb7HzY3wyiRiYtBOX75fMSSwkSVQ==}
+  '@tensorlakeai/native-linux-arm64-gnu@0.6.6':
+    resolution: {integrity: sha512-5+OyJtNLgld/Vnj0LP+CxAo0o5UNRnMDTZVpjhSQMRJcYcj94+TbXVSkVxAG93m5Jo2WANBQG/d/H+0c+p4ioQ==}
     engines: {node: '>=22.0.0'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@tensorlakeai/native-linux-arm64-musl@0.5.165':
-    resolution: {integrity: sha512-wPcQG9iTjO10slRMBrQidiBzGGjj2upcJIcjdsDUGtEkAVJZ6Dmeu7lw5TwZr/MyMzDf1vPGKaE+AITCMnBRLg==}
+  '@tensorlakeai/native-linux-arm64-musl@0.6.6':
+    resolution: {integrity: sha512-3enABm8Fhe2TXwz63RDrx3Dl3xYJlYmJm4d8Vozvoysv0s5MYvjj5QPgCI15EfMlPfkX5SVhi3DxXAuVZaUzPQ==}
     engines: {node: '>=22.0.0'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@tensorlakeai/native-linux-x64-gnu@0.5.165':
-    resolution: {integrity: sha512-1HBztt+OwX1yl7kkhi/jOpZB/B/0Yy+esZIIQjbG1Ym97jj9gWJbuywlyw/jrCOg8NUtafF63YSkBtZvjc4a+Q==}
+  '@tensorlakeai/native-linux-x64-gnu@0.6.6':
+    resolution: {integrity: sha512-fsqd8t1UTWajuXK8vS2WX3ieAd9lbgBPYqzJ8CeLAsKB5pML+cr03ZTJ56hnag/HJLO2Ek81CZ+QkoceuxmWjA==}
     engines: {node: '>=22.0.0'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@tensorlakeai/native-linux-x64-musl@0.5.165':
-    resolution: {integrity: sha512-Ay3SikPjbvFRIpt+Z1HciNw7y7PH7sXiG/omIf3G4qYkihkeIa+6LzHyJ8Qb2gGMd9w+yjZJCtE0BFO2XrIvYQ==}
+  '@tensorlakeai/native-linux-x64-musl@0.6.6':
+    resolution: {integrity: sha512-xCx+OOnoBY4c9cD3Zcw0bw9jLl5giWOhcwR6UKPWaoETxMrZ4k+kyXSjexg9WKy2OQmNEpAs96V5rj0aXog+Eg==}
     engines: {node: '>=22.0.0'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@tensorlakeai/native-win32-x64@0.5.165':
-    resolution: {integrity: sha512-AEEvjiq/y5tLyddqyWGiIMZvkBdlRWCEwLBexVYUHjAdOn7gtorNaUDaOv8EMNkAcOfP0dNr2QBozpRLpBK0fA==}
+  '@tensorlakeai/native-win32-x64@0.6.6':
+    resolution: {integrity: sha512-mPBBLE3MxVm/fyr7hCKVeb335OznGMyobG10RSg2Bfbmze+8MHfX0iBppSNYNpg1J54l1FCOkLOnsy0DWyUAZQ==}
     engines: {node: '>=22.0.0'}
     cpu: [x64]
     os: [win32]
 
-  '@tensorlakeai/tensorlake@0.5.165':
-    resolution: {integrity: sha512-Vtu/I9aGV7BNRe967OQqEEKmpkD/6D0lxLJqe8NcRNncHdUvbNYIRs7usDhpmXs/9fekxPNvrpwK508TlDQckQ==}
+  '@tensorlakeai/tensorlake@0.6.6':
+    resolution: {integrity: sha512-er3iiyb5kO1M58nCXFdR1qII1yJ3oJYQKM+DWBLIz8hRHNXPpzEjR/yS9KkkIK44OkvAzFnrcs9lJEsSJTydpg==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -3003,9 +2978,9 @@ packages:
     peerDependencies:
       zod: ^3.25.0 || ^4.0.0
 
-  '@vercel/blob@2.9.0':
-    resolution: {integrity: sha512-o+1CMRlT8/RvGo1aGkFv40F7v3MLdSOaVaIccepBXWrXgonKId3hHKSKGQ+iBDPoSe03crmHfhpHtTs0CCXiig==}
-    engines: {node: '>=20.0.0'}
+  '@vercel/blob@3.0.1':
+    resolution: {integrity: sha512-UbVK+kefM/ViozGFO1KKEDmICC/6o/LNTYdS+yIbf3sM/S39Z54idEmqt7wgd58qXaIhbABha8T5b0y8hsSjyA==}
+    engines: {node: '>=22.0.0'}
 
   '@vercel/cli-config@0.3.1':
     resolution: {integrity: sha512-sISbygqlFXYb8qfPu/+2Cf/A8IjrlAuZePdag3EDQr2PRA455s7UZtl9Ro674CWsB/saBRmz3jEkw0YsQs8OoQ==}
@@ -3013,9 +2988,23 @@ packages:
   '@vercel/cli-config@0.4.0':
     resolution: {integrity: sha512-7+DnWjfcHA/u2FjiPMknhlqZFmJZZq1qS5ziIxNH+3zNBo2U4NQjkJABKDGMZlLBlBLK94RXuA2dceC4SCFumA==}
 
+  '@vercel/cli-config@0.6.1':
+    resolution: {integrity: sha512-2hW9CjHi0Ry+94F6BKIqVJg3s5X9Pe80AOHns3lNHaM3R/GLh5xVsOi0sY2uo97Vd6F50OmKaYKYt12BdMF5Ww==}
+
+  '@vercel/cli-config@0.6.4':
+    resolution: {integrity: sha512-uzzTXQs08K3hrLRXQyk1d2D/5vc8+X4huEpi+p1q4kOka815Cruj2cuaQYeRqTOoxGSU6Vyzl7qTgEWq160g/Q==}
+
   '@vercel/cli-exec@1.0.1':
     resolution: {integrity: sha512-g9XerViJ/paZujufXYcu5XYI2vU2rtB4sgdpjUHde5RnOkdmpu0ngH46LCFGHoPXO/C+qDPSczIHIRN+8Q2YKQ==}
     engines: {node: '>= 18'}
+
+  '@vercel/cli-exec@2.0.2':
+    resolution: {integrity: sha512-aHF6cO0yruJlX3qAQ3PvPMmOE089gIeWCMFmfqSXOpFPtBaHkh8Tdf2+k7dFDW8qzjWNpG9i7vFNrsYO2m8ywA==}
+    engines: {node: '>= 22'}
+
+  '@vercel/cli-exec@2.0.4':
+    resolution: {integrity: sha512-Fxduw9HQo3egHqXGwLKhHLFJDFpAyAqaCRVMo8X5iCqgeMvX6YUYVhXz9pelvGlnFi/izO0x8Bh8NyvBt3/qDw==}
+    engines: {node: '>= 22'}
 
   '@vercel/detect-agent@1.2.5':
     resolution: {integrity: sha512-0krENrjuitlW8s6TJu0MlqCevyCU7K7JK63jZAf7xZ6n17tx+vUEwzHT3sTxawtwZxaW21hu+oFUpoOrm49FsQ==}
@@ -3025,13 +3014,17 @@ packages:
     resolution: {integrity: sha512-5tWaC9V+u4SHcSMKBz9FQb3Dhl/1A2lQ6QqHovu8uQeb8dTyjEevpJMANm/uQEn/usYB63fpdjWYjkJ8/bGtjA==}
     engines: {node: '>=14'}
 
+  '@vercel/detect-agent@2.0.2':
+    resolution: {integrity: sha512-lVEvgx0uSxU/o3MYUR4TXNV2aAlGc3udQ7V8CY6jkAcQ22a2rYa+HEcjWy2ZEMECLEIKiGnG1dLW6SnEIHv1jQ==}
+    engines: {node: '>= 22'}
+
   '@vercel/drives@1.0.0':
     resolution: {integrity: sha512-5d/Gqvz5BRtN+klLJ3vMeHHbCFZvJx7pkNaRlyIny5WcA/YEH/TzQTmtXyuQ/1tX2kXDWrr3zKoDbHtaOZtCpA==}
     engines: {node: '>=22.19.0'}
 
-  '@vercel/oidc@3.8.10':
-    resolution: {integrity: sha512-sPw1kIfQEA6/2dB+zlAJHnhhNBRJ8t/t4HfFvKO+g0EPBA7NbCKyGovuhgAV6Mnl865ka7HqCEguIy596czdAw==}
-    engines: {node: '>= 20'}
+  '@vercel/drives@1.3.3':
+    resolution: {integrity: sha512-5N0is2/xNfOOzFtKP2xNKj+wgjf8XLkl82d1ZBKRMeI305VqWJE/BoP7wPdGAFnkhPT3JAqySHW8aJCmswfhpg==}
+    engines: {node: '>=22.19.0'}
 
   '@vercel/oidc@4.0.0':
     resolution: {integrity: sha512-ko6ATeRUlHZMB5hLFdC7+/Q1dI2f3NX3gZHxtpALdkxurwjD5HFHGWYF+4o+4SF0E47jg6KzcHknmRpHcKgJ5A==}
@@ -3041,8 +3034,20 @@ packages:
     resolution: {integrity: sha512-LBNEPlKHv3ZAhOX2Dcj1hrxdmqYrdzxukGltouKbyjU8IeJvAFSuOHn5X0ZWg0qG2huANcgrHAb03giWeUyubQ==}
     engines: {node: '>= 20'}
 
+  '@vercel/oidc@6.0.3':
+    resolution: {integrity: sha512-fZ1vuZwhE7QKQgMJyyS4gb/cE8nWrQx1GdANKe6IoflYa0LwzC6PvUW2F3tWQkWMgKoEQ31ouZP6ZugBhKVsaA==}
+    engines: {node: '>= 22'}
+
+  '@vercel/oidc@6.0.8':
+    resolution: {integrity: sha512-bP/o0Uv2viZ8hy9sz+aRDszVC49Jr9Z1gGfpBuRLCJSmXVHuXa2GOE1R+zgHjw9NTEd0KwFm6GPK7KXEdWitCg==}
+    engines: {node: '>= 22'}
+
   '@vercel/sandbox@4.1.0':
     resolution: {integrity: sha512-i18DyS69fyHxKKhaxPtDSYqF89+kCjm4InHwhLf6mF/2za+dq1y31ggIrOyOIznhYAKNcke9D6myaFqcYehBDQ==}
+    engines: {node: '>=22.19.0'}
+
+  '@vercel/sandbox@5.4.1':
+    resolution: {integrity: sha512-5Oih4dHVam2WjCjB0HJtca5oJB1WK8YU6wZa9vPdKFlrDmGyYdcO8WDSw1SwPOaUXj45OOMIcTcZIrV8XuNVFQ==}
     engines: {node: '>=22.19.0'}
 
   '@vitest/coverage-v8@1.6.1':
@@ -3577,6 +3582,9 @@ packages:
 
   computesdk@4.2.0:
     resolution: {integrity: sha512-imFVQaoG69+T/0fkbL0KHQJIFy8oiAGfjmXoDmMrxM0pgtoSR+UOHb3YquFomse/l65Vs05mlhlM61p36ma44w==}
+
+  computesdk@4.2.1:
+    resolution: {integrity: sha512-mNDeAT91JOpOHbL1zM4jJVOsQTElVn2SagzcH2WwVGXAZdJvccw8ggshTVWWyIqsfZcU8iI6BxvHKhmANKGQtg==}
 
   concat-map@0.0.1:
     resolution: {integrity: sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==}
@@ -4234,10 +4242,6 @@ packages:
     resolution: {integrity: sha512-Q6HuSEyoaxi0AgqUrOYb2gc77fDl4QugRoHpreI8VpW/VzPsoKyxjL8tGKLmZpWlvC1uVBXM85tykoQpCGBF5g==}
     engines: {node: '>=22'}
 
-  google-proto-files@5.0.3:
-    resolution: {integrity: sha512-HrKG4IIPUHaU1E4+J8yETm41N39+pm9z+ZBERNcq+q8ltHRcFwTcxSviqJSuxPiZJNTWmdBhp03xcElCRlQPxA==}
-    engines: {node: '>=18'}
-
   gopd@1.2.0:
     resolution: {integrity: sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==}
     engines: {node: '>= 0.4'}
@@ -4409,10 +4413,6 @@ packages:
     resolution: {integrity: sha512-7bVbi0huj/wrIAOzb8U1aszg9kdi3KN/CyU19CTI7tAoZYEZoL9yCDXpbXN+uPsuWnP02cyug1gleqq+TU+YCA==}
     engines: {node: '>= 0.4'}
 
-  is-buffer@2.0.5:
-    resolution: {integrity: sha512-i2R6zNFDwgEHJyQUtJEk0XFi1i0dPFn/oqjK3/vPCcDeJvW5NQ83V8QbicfF1SupOaB0h8ntgBC2YiE7dfyctQ==}
-    engines: {node: '>=4'}
-
   is-callable@1.2.7:
     resolution: {integrity: sha512-1BC0BVFhS/p0qtw6enp8e+8OD0UrK0oFLztSjNzhcKA3WDuJxxAPXzPuPtKkjEY9UUoEWlX/8fgKeu2S8i9JTA==}
     engines: {node: '>= 0.4'}
@@ -4467,9 +4467,6 @@ packages:
   is-network-error@1.3.2:
     resolution: {integrity: sha512-PhBY86zaxNZUuWP6h13Vu5oFe0XY6/UlKzQnYFELzGVHygP3MxmvTfYSG7GN3aIab/iWudSMgjSnG9Dq+nHrgA==}
     engines: {node: '>=16'}
-
-  is-node-process@1.2.0:
-    resolution: {integrity: sha512-Vg4o6/fqPxIjtxgUH5QLJhwZ7gW5diGCVlXpuUfELC62CuxM1iHcRe51f2W1FDy04Ai4KJkagKjx3XaqyfRKXw==}
 
   is-number@7.0.0:
     resolution: {integrity: sha512-41Cifkg6e8TylSpdtTpeLVMqvSBEVzTttHvERD741+pnZ8ANv0004MRL43QKPDlK9cGvNp6NZWZUBlbGXYxxng==}
@@ -4780,13 +4777,8 @@ packages:
     resolution: {integrity: sha512-PXwfBhYu0hBCPw8Dn0E+WDYb7af3dSLVWKi3HGv84IdF4TyFoC0ysxFd0Goxw7nSv4T/PzEJQxsYsEiFCKo2BA==}
     engines: {node: '>=8.6'}
 
-  microsandbox@0.7.16:
-    resolution: {integrity: sha512-qSlB+OOb/xZAYkzbnN4ss5BpmSZRaYgm00rg8skWsWrYKhx6jabHYSQmRxo+o0YocOuEAScHMJeBe+vKLQxSqA==}
-    engines: {node: '>= 22'}
-    hasBin: true
-
-  microsandbox@0.8.5:
-    resolution: {integrity: sha512-buoBCmbDfAzBs3JiUVCb1tx5IGXPTPf90M2uFNPhoi9oR4Xy0gHERYs/3hz2AoPb/UIMoNOeUhkJa0rE8cKliw==}
+  microsandbox@0.8.7:
+    resolution: {integrity: sha512-05HUsrUW4nLOFtqNV6p4wAqqqQPFrqdFQJ8uvU6ziMUdE5HBQlxo64FnqIZF2FqmcZDuqzslSr4e4dT7b6tpOg==}
     engines: {node: '>= 22'}
     hasBin: true
 
@@ -4863,11 +4855,11 @@ packages:
   mlly@1.8.2:
     resolution: {integrity: sha512-d+ObxMQFmbt10sretNDytwt85VrbkhhUA/JBGm1MPaWJ65Cl4wOgLaB1NYvJSZ0Ef03MMEU/0xpPMXUIQ29UfA==}
 
-  modal@0.11.2:
-    resolution: {integrity: sha512-niCPjxpacby5aWDKE5uq0hvYGZJ1md0vRhSxIZYsozSi2Y6ddEdoaXYFjh/zI6cczhIW5uL3m+juhsxaO8yd0Q==}
-
   modal@0.12.0:
     resolution: {integrity: sha512-J+7bhCqsBlLEpvTv6HRDTIqLjaRoErLIgjHLMpRyQeXSlqrSYBiCEoKk/KXzl2s7W9bxAI07QXQkYXL4PsQ6OQ==}
+
+  modal@0.12.1:
+    resolution: {integrity: sha512-8Ht2gmjhmehdT3kawFuLNze/58cgnhgtKXeInd2lsD94OWHcaZkYuj8ZEI1PnKosfyvxlBGBGYyRWPGRh5ZjAw==}
 
   modern-tar@0.7.7:
     resolution: {integrity: sha512-t9VmxaqrmANnEOBhpSDI6HD192Ge48k8vmWqQQL7hSFEqHEYwZbbsu49+aKLWZeRvFs3j1pMhXOqqF4kPlvjkQ==}
@@ -4978,8 +4970,8 @@ packages:
     resolution: {integrity: sha512-CMDW+NqbrjoN/db+qr4ZGQ1UlwCMTm3To9ITFTVk/j6/lmivfvm3l6RVWwP24FlDwoX5f/LEWje/v5lusII1qg==}
     engines: {node: '>=20'}
 
-  novita-sandbox@2.1.6:
-    resolution: {integrity: sha512-qQH2w7glCfUCZDNz3zccxEtgoY/tQfe7VvedBP+vimq8BwLJR8/scJZyPdZHkvhbyJSR2WgNurCRDFcQ2IHsvw==}
+  novita-sandbox@2.1.7:
+    resolution: {integrity: sha512-h2ChGR2d3oDO0dBYrDdViAD05NeHs10wi9ZfGw0x+3odcv+HUvvBgtf8V98od09XiHa861QUladzL2lTb9lu4w==}
     engines: {node: '>=20'}
 
   npm-run-path@4.0.1:
@@ -5857,6 +5849,10 @@ packages:
     resolution: {integrity: sha512-6hRDYSXTN1lBYS43nCfpxPG6M+n1VQ+KABZ8nI2mDg8Aeo1e/cbxPMr8w6Z5bPIlh3vLwzOvkMjBmtEJZcUydw==}
     engines: {node: '>=22.0.0'}
 
+  tensorlake@0.6.6:
+    resolution: {integrity: sha512-Bh+41peNOLNnwvQKCcJBkYmeolPEDzfhKU/GZgUj9GornRCL8Q6oh+bIAa+4+FzrNm4Tmgox8BVqj1OBePniTg==}
+    engines: {node: '>=22.0.0'}
+
   term-canvas@0.0.5:
     resolution: {integrity: sha512-eZ3rIWi5yLnKiUcsW8P79fKyooaLmyLWAGqBhFspqMxRNUiB4GmHHk5AzQ4LxvFbJILaXqQZLwbbATLOhCFwkw==}
 
@@ -5884,10 +5880,6 @@ packages:
 
   thenify@3.3.1:
     resolution: {integrity: sha512-RVZSIV5IG10Hk3enotrhvz0T9em6cyHBLkH/YAZuKqd8hRkKhSfCGIcP2KUY0EPxndzANBmNllzWPwak+bheSw==}
-
-  throttleit@2.1.0:
-    resolution: {integrity: sha512-nt6AMGKW1p/70DF/hGBdJB57B8Tspmbp5gfJ8ilhLnt7kkr2ye7hzD6NVG8GGErk2HWF34igrL2CXmNIkzKqKw==}
-    engines: {node: '>=18'}
 
   tinybench@2.9.0:
     resolution: {integrity: sha512-0+DUvqWMValLmha6lr4kD8iAMK1HzV0/aKnCtWb9v9641TnP/MFb7Pc2bxoxQjTXAErryXVgUOfv2YqNllqGeg==}
@@ -6144,10 +6136,6 @@ packages:
 
   vscode-languageserver-types@3.18.5:
     resolution: {integrity: sha512-kPd6+JQNz3HMJvjKlqUxERSlZHAntl/aGpsk7ImwIh0ewDKDcjgAEyVSYciPiOJD3ftbK9IrfiqUeTZLSbCizw==}
-
-  walkdir@0.4.1:
-    resolution: {integrity: sha512-3eBwRyEln6E1MSzcxcVpQIhRG8Q1jLvEqRmCZqS3dsfXEDR/AhOF4d+jHg1qvDCpYaVRZjENPQyrVxAkQqxPgQ==}
-    engines: {node: '>=6.0.0'}
 
   web-streams-polyfill@3.3.3:
     resolution: {integrity: sha512-d2JWLCivmZYTSIoge9MsgFCZrt571BikcWGYkjC1khllbTeDlGqZ2D8vD8E/lJa8WGWbb7Plm8/XJYV7IJHZZw==}
@@ -6731,6 +6719,10 @@ snapshots:
 
   '@bcoe/v8-coverage@0.2.3': {}
 
+  '@beadrun/sdk@0.2.2':
+    dependencies:
+      e2b: 2.68.0
+
   '@beamcloud/beam-js@1.1.6(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@6.0.6)':
     dependencies:
       axios: 1.21.1
@@ -7081,11 +7073,12 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@computesdk/bead@0.1.6':
+  '@computesdk/bead@0.2.3':
     dependencies:
-      '@computesdk/provider': 2.1.45
-      computesdk: 4.1.39
-      e2b: 2.68.0
+      '@beadrun/sdk': 0.2.2
+      '@computesdk/provider': 2.1.48
+      computesdk: 4.2.1
+      undici: 8.14.1
 
   '@computesdk/beam@0.3.48(bufferutil@4.2.0)(typescript@5.9.3)(utf-8-validate@6.0.6)':
     dependencies:
@@ -7388,7 +7381,7 @@ snapshots:
     dependencies:
       '@computesdk/provider': 2.1.43
       computesdk: 4.1.37
-      microsandbox: 0.8.5
+      microsandbox: 0.8.7
 
   '@computesdk/miosa@1.2.35(bufferutil@4.2.0)(utf-8-validate@6.0.6)':
     dependencies:
@@ -7435,11 +7428,11 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@computesdk/novita@0.0.40':
+  '@computesdk/novita@0.0.45':
     dependencies:
-      '@computesdk/provider': 2.1.43
-      computesdk: 4.1.37
-      novita-sandbox: 2.1.6
+      '@computesdk/provider': 2.1.48
+      computesdk: 4.2.1
+      novita-sandbox: 2.1.7
 
   '@computesdk/offstage@1.0.13':
     dependencies:
@@ -7501,6 +7494,12 @@ snapshots:
     dependencies:
       '@computesdk/cmd': 0.4.3
       computesdk: 4.2.0
+      daemond: 0.1.12
+
+  '@computesdk/provider@2.1.48':
+    dependencies:
+      '@computesdk/cmd': 0.4.3
+      computesdk: 4.2.1
       daemond: 0.1.12
 
   '@computesdk/quilt@1.0.41':
@@ -7796,7 +7795,7 @@ snapshots:
 
   '@e2b/dockerfile-utils@0.1.3': {}
 
-  '@electric-sql/pglite@0.5.17': {}
+  '@electric-sql/pglite@0.6.4': {}
 
   '@esbuild/aix-ppc64@0.21.5':
     optional: true
@@ -8305,13 +8304,11 @@ snapshots:
       globby: 11.1.0
       read-yaml-file: 1.1.0
 
-  '@microsandbox/core@0.8.5':
+  '@microsandbox/core@0.8.7':
     dependencies:
-      '@microsandbox/types': 0.8.5
+      '@microsandbox/types': 0.8.7
 
-  '@microsandbox/types@0.7.16': {}
-
-  '@microsandbox/types@0.8.5': {}
+  '@microsandbox/types@0.8.7': {}
 
   '@miosa/sdk@3.17.0(bufferutil@4.2.0)(utf-8-validate@6.0.6)':
     optionalDependencies:
@@ -9180,7 +9177,7 @@ snapshots:
 
   '@socket.io/component-emitter@3.1.2': {}
 
-  '@storagesdk/adapters@0.13.0(@aws-sdk/client-s3@3.1181.0)(@aws-sdk/lib-storage@3.1181.0(@aws-sdk/client-s3@3.1181.0))(@aws-sdk/s3-presigned-post@3.1181.0)(@aws-sdk/s3-request-presigner@3.1181.0)(@azure/storage-blob@12.34.0)(@google-cloud/storage@9.0.0)(@tigrisdata/storage@3.26.0)(@vercel/blob@2.9.0)(tensorlake@0.5.165(bufferutil@4.2.0)(utf-8-validate@6.0.6))':
+  '@storagesdk/adapters@0.13.0(@aws-sdk/client-s3@3.1181.0)(@aws-sdk/lib-storage@3.1181.0(@aws-sdk/client-s3@3.1181.0))(@aws-sdk/s3-presigned-post@3.1181.0)(@aws-sdk/s3-request-presigner@3.1181.0)(@azure/storage-blob@12.34.0)(@google-cloud/storage@9.0.0)(@tigrisdata/storage@3.26.0)(@vercel/blob@3.0.1)(tensorlake@0.6.6(bufferutil@4.2.0)(utf-8-validate@6.0.6))':
     dependencies:
       '@storagesdk/core': 0.5.0
     optionalDependencies:
@@ -9191,42 +9188,29 @@ snapshots:
       '@azure/storage-blob': 12.34.0
       '@google-cloud/storage': 9.0.0
       '@tigrisdata/storage': 3.26.0
-      '@vercel/blob': 2.9.0
-      tensorlake: 0.5.165(bufferutil@4.2.0)(utf-8-validate@6.0.6)
+      '@vercel/blob': 3.0.1
+      tensorlake: 0.6.6(bufferutil@4.2.0)(utf-8-validate@6.0.6)
 
   '@storagesdk/core@0.5.0': {}
 
-  '@superradcompany/microsandbox-darwin-arm64@0.7.16':
+  '@superradcompany/microsandbox-darwin-arm64@0.8.7':
     optional: true
 
-  '@superradcompany/microsandbox-darwin-arm64@0.8.5':
+  '@superradcompany/microsandbox-linux-arm64-gnu@0.8.7':
     optional: true
 
-  '@superradcompany/microsandbox-linux-arm64-gnu@0.7.16':
+  '@superradcompany/microsandbox-linux-x64-gnu@0.8.7':
     optional: true
 
-  '@superradcompany/microsandbox-linux-arm64-gnu@0.8.5':
+  '@superradcompany/microsandbox-win32-arm64-msvc@0.8.7':
     optional: true
 
-  '@superradcompany/microsandbox-linux-x64-gnu@0.7.16':
-    optional: true
-
-  '@superradcompany/microsandbox-linux-x64-gnu@0.8.5':
-    optional: true
-
-  '@superradcompany/microsandbox-win32-arm64-msvc@0.7.16':
-    optional: true
-
-  '@superradcompany/microsandbox-win32-arm64-msvc@0.8.5':
-    optional: true
-
-  '@superradcompany/microsandbox-win32-x64-msvc@0.7.16':
-    optional: true
-
-  '@superradcompany/microsandbox-win32-x64-msvc@0.8.5':
+  '@superradcompany/microsandbox-win32-x64-msvc@0.8.7':
     optional: true
 
   '@superserve/sdk@0.13.0': {}
+
+  '@superserve/sdk@0.15.0': {}
 
   '@tangle-network/agent-core@1.0.7(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))':
     dependencies:
@@ -9264,40 +9248,34 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@tensorlakeai/native-darwin-arm64@0.5.165':
+  '@tensorlakeai/native-darwin-arm64@0.6.6':
     optional: true
 
-  '@tensorlakeai/native-linux-arm64-gnu@0.5.165':
+  '@tensorlakeai/native-linux-arm64-gnu@0.6.6':
     optional: true
 
-  '@tensorlakeai/native-linux-arm64-musl@0.5.165':
+  '@tensorlakeai/native-linux-arm64-musl@0.6.6':
     optional: true
 
-  '@tensorlakeai/native-linux-x64-gnu@0.5.165':
+  '@tensorlakeai/native-linux-x64-gnu@0.6.6':
     optional: true
 
-  '@tensorlakeai/native-linux-x64-musl@0.5.165':
+  '@tensorlakeai/native-linux-x64-musl@0.6.6':
     optional: true
 
-  '@tensorlakeai/native-win32-x64@0.5.165':
+  '@tensorlakeai/native-win32-x64@0.6.6':
     optional: true
 
-  '@tensorlakeai/tensorlake@0.5.165(bufferutil@4.2.0)(utf-8-validate@6.0.6)':
+  '@tensorlakeai/tensorlake@0.6.6(bufferutil@4.2.0)(utf-8-validate@6.0.6)':
     dependencies:
-      '@grpc/grpc-js': 1.14.7
-      '@grpc/proto-loader': 0.8.1
-      ajv: 8.20.0
-      fflate: 0.8.3
-      google-proto-files: 5.0.3
-      nanoid: 3.3.20
-      ws: 8.23.0(bufferutil@4.2.0)(utf-8-validate@6.0.6)
+      ws: 8.23.3(bufferutil@4.2.0)(utf-8-validate@6.0.6)
     optionalDependencies:
-      '@tensorlakeai/native-darwin-arm64': 0.5.165
-      '@tensorlakeai/native-linux-arm64-gnu': 0.5.165
-      '@tensorlakeai/native-linux-arm64-musl': 0.5.165
-      '@tensorlakeai/native-linux-x64-gnu': 0.5.165
-      '@tensorlakeai/native-linux-x64-musl': 0.5.165
-      '@tensorlakeai/native-win32-x64': 0.5.165
+      '@tensorlakeai/native-darwin-arm64': 0.6.6
+      '@tensorlakeai/native-linux-arm64-gnu': 0.6.6
+      '@tensorlakeai/native-linux-arm64-musl': 0.6.6
+      '@tensorlakeai/native-linux-x64-gnu': 0.6.6
+      '@tensorlakeai/native-linux-x64-musl': 0.6.6
+      '@tensorlakeai/native-win32-x64': 0.6.6
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -9415,14 +9393,9 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@vercel/blob@2.9.0':
+  '@vercel/blob@3.0.1':
     dependencies:
-      '@vercel/oidc': 3.8.10
-      async-retry: 1.3.3
-      is-buffer: 2.0.5
-      is-node-process: 1.2.0
-      throttleit: 2.1.0
-      undici: 6.29.1
+      '@vercel/oidc': 6.0.8
 
   '@vercel/cli-config@0.3.1':
     dependencies:
@@ -9434,13 +9407,33 @@ snapshots:
       xdg-app-paths: 5.1.0
       zod: 4.6.7
 
+  '@vercel/cli-config@0.6.1':
+    dependencies:
+      xdg-app-paths: 5.1.0
+      zod: 4.6.7
+
+  '@vercel/cli-config@0.6.4':
+    dependencies:
+      xdg-app-paths: 5.1.0
+      zod: 4.6.7
+
   '@vercel/cli-exec@1.0.1':
+    dependencies:
+      execa: 5.1.1
+
+  '@vercel/cli-exec@2.0.2':
+    dependencies:
+      execa: 5.1.1
+
+  '@vercel/cli-exec@2.0.4':
     dependencies:
       execa: 5.1.1
 
   '@vercel/detect-agent@1.2.5': {}
 
   '@vercel/detect-agent@1.2.7': {}
+
+  '@vercel/detect-agent@2.0.2': {}
 
   '@vercel/drives@1.0.0':
     dependencies:
@@ -9451,14 +9444,20 @@ snapshots:
       async-retry: 1.3.3
       ms: 2.1.3
       picocolors: 1.1.1
-      undici: 8.14.0
+      undici: 8.14.1
       zod: 4.6.7
 
-  '@vercel/oidc@3.8.10':
+  '@vercel/drives@1.3.3':
     dependencies:
-      '@vercel/cli-config': 0.3.1
-      '@vercel/cli-exec': 1.0.1
-      jose: 5.10.0
+      '@vercel/cli-config': 0.6.4
+      '@vercel/detect-agent': 2.0.2
+      '@vercel/oidc': 6.0.8
+      '@workflow/serde': 4.1.0-beta.2
+      async-retry: 1.3.3
+      ms: 2.1.3
+      picocolors: 1.1.1
+      undici: 8.14.1
+      zod: 4.6.7
 
   '@vercel/oidc@4.0.0':
     dependencies:
@@ -9471,6 +9470,16 @@ snapshots:
       '@vercel/cli-config': 0.4.0
       '@vercel/cli-exec': 1.0.1
       jose: 5.10.0
+
+  '@vercel/oidc@6.0.3':
+    dependencies:
+      '@vercel/cli-config': 0.6.1
+      '@vercel/cli-exec': 2.0.2
+
+  '@vercel/oidc@6.0.8':
+    dependencies:
+      '@vercel/cli-config': 0.6.4
+      '@vercel/cli-exec': 2.0.4
 
   '@vercel/sandbox@4.1.0':
     dependencies:
@@ -9486,6 +9495,26 @@ snapshots:
       picocolors: 1.1.1
       tar-stream: 3.1.7
       undici: 8.12.4
+      xdg-app-paths: 5.1.0
+      zod: 4.6.7
+    transitivePeerDependencies:
+      - bare-abort-controller
+      - react-native-b4a
+
+  '@vercel/sandbox@5.4.1':
+    dependencies:
+      '@vercel/detect-agent': 1.2.7
+      '@vercel/drives': 1.3.3
+      '@vercel/oidc': 6.0.3
+      '@workflow/serde': 4.1.0-beta.2
+      async-retry: 1.3.3
+      jose: 6.2.3
+      jsonlines: 0.1.1
+      lru-cache: 10.4.3
+      ms: 2.1.3
+      picocolors: 1.1.1
+      tar-stream: 3.1.7
+      undici: 8.14.1
       xdg-app-paths: 5.1.0
       zod: 4.6.7
     transitivePeerDependencies:
@@ -10079,6 +10108,13 @@ snapshots:
       undici: 7.30.5
 
   computesdk@4.2.0:
+    dependencies:
+      '@benchsdk/cli': 0.9.5
+      '@computesdk/cmd': 0.4.3
+      daemond: 0.1.12
+      undici: 7.30.5
+
+  computesdk@4.2.1:
     dependencies:
       '@benchsdk/cli': 0.9.5
       '@computesdk/cmd': 0.4.3
@@ -10889,11 +10925,6 @@ snapshots:
 
   google-logging-utils@2.2.0: {}
 
-  google-proto-files@5.0.3:
-    dependencies:
-      protobufjs: 7.6.6
-      walkdir: 0.4.1
-
   gopd@1.2.0: {}
 
   graceful-fs@4.2.12: {}
@@ -11074,8 +11105,6 @@ snapshots:
       call-bound: 1.0.4
       has-tostringtag: 1.0.2
 
-  is-buffer@2.0.5: {}
-
   is-callable@1.2.7: {}
 
   is-core-module@2.18.0:
@@ -11116,8 +11145,6 @@ snapshots:
   is-interactive@2.0.0: {}
 
   is-network-error@1.3.2: {}
-
-  is-node-process@1.2.0: {}
 
   is-number@7.0.0: {}
 
@@ -11407,25 +11434,15 @@ snapshots:
       braces: 3.0.3
       picomatch: 2.3.2
 
-  microsandbox@0.7.16:
+  microsandbox@0.8.7:
     dependencies:
-      '@microsandbox/types': 0.7.16
+      '@microsandbox/core': 0.8.7
     optionalDependencies:
-      '@superradcompany/microsandbox-darwin-arm64': 0.7.16
-      '@superradcompany/microsandbox-linux-arm64-gnu': 0.7.16
-      '@superradcompany/microsandbox-linux-x64-gnu': 0.7.16
-      '@superradcompany/microsandbox-win32-arm64-msvc': 0.7.16
-      '@superradcompany/microsandbox-win32-x64-msvc': 0.7.16
-
-  microsandbox@0.8.5:
-    dependencies:
-      '@microsandbox/core': 0.8.5
-    optionalDependencies:
-      '@superradcompany/microsandbox-darwin-arm64': 0.8.5
-      '@superradcompany/microsandbox-linux-arm64-gnu': 0.8.5
-      '@superradcompany/microsandbox-linux-x64-gnu': 0.8.5
-      '@superradcompany/microsandbox-win32-arm64-msvc': 0.8.5
-      '@superradcompany/microsandbox-win32-x64-msvc': 0.8.5
+      '@superradcompany/microsandbox-darwin-arm64': 0.8.7
+      '@superradcompany/microsandbox-linux-arm64-gnu': 0.8.7
+      '@superradcompany/microsandbox-linux-x64-gnu': 0.8.7
+      '@superradcompany/microsandbox-win32-arm64-msvc': 0.8.7
+      '@superradcompany/microsandbox-win32-x64-msvc': 0.8.7
 
   mime-db@1.52.0: {}
 
@@ -11490,7 +11507,7 @@ snapshots:
       pkg-types: 1.3.1
       ufo: 1.6.4
 
-  modal@0.11.2:
+  modal@0.12.0:
     dependencies:
       '@grpc/grpc-js': 1.14.7
       cbor-x: 1.6.9
@@ -11500,7 +11517,7 @@ snapshots:
       smol-toml: 1.9.1
       uuid: 11.1.1
 
-  modal@0.12.0:
+  modal@0.12.1:
     dependencies:
       '@grpc/grpc-js': 1.14.7
       cbor-x: 1.6.9
@@ -11615,7 +11632,7 @@ snapshots:
       platform: 1.3.6
       tar: 7.5.23
 
-  novita-sandbox@2.1.6:
+  novita-sandbox@2.1.7:
     dependencies:
       '@bufbuild/protobuf': 2.17.0
       '@connectrpc/connect': 2.0.0-rc.3(@bufbuild/protobuf@2.17.0)
@@ -11623,7 +11640,7 @@ snapshots:
       chalk: 5.6.2
       compare-versions: 6.1.1
       dockerfile-ast: 0.7.1
-      glob: 14.0.6
+      glob: 14.0.9
       openapi-fetch: 0.14.1
       platform: 1.3.6
       tar: 7.5.23
@@ -12590,7 +12607,14 @@ snapshots:
 
   tensorlake@0.5.165(bufferutil@4.2.0)(utf-8-validate@6.0.6):
     dependencies:
-      '@tensorlakeai/tensorlake': 0.5.165(bufferutil@4.2.0)(utf-8-validate@6.0.6)
+      '@tensorlakeai/tensorlake': 0.6.6(bufferutil@4.2.0)(utf-8-validate@6.0.6)
+    transitivePeerDependencies:
+      - bufferutil
+      - utf-8-validate
+
+  tensorlake@0.6.6(bufferutil@4.2.0)(utf-8-validate@6.0.6):
+    dependencies:
+      '@tensorlakeai/tensorlake': 0.6.6(bufferutil@4.2.0)(utf-8-validate@6.0.6)
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -12622,8 +12646,6 @@ snapshots:
   thenify@3.3.1:
     dependencies:
       any-promise: 1.3.0
-
-  throttleit@2.1.0: {}
 
   tinybench@2.9.0: {}
 
@@ -12740,7 +12762,8 @@ snapshots:
   undici-types@8.3.0:
     optional: true
 
-  undici@6.29.1: {}
+  undici@6.29.1:
+    optional: true
 
   undici@7.30.2: {}
 
@@ -12850,8 +12873,6 @@ snapshots:
   vscode-languageserver-textdocument@1.0.16: {}
 
   vscode-languageserver-types@3.18.5: {}
-
-  walkdir@0.4.1: {}
 
   web-streams-polyfill@3.3.3: {}
 

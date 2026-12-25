@@ -214,7 +214,7 @@
     "@computesdk/archil": "^0.4.54",
     "@computesdk/arker": "^0.1.46",
     "@computesdk/beam": "^0.3.48",
-    "@computesdk/bead": "^0.1.6",
+    "@computesdk/bead": "^0.2.3",
     "@computesdk/blaxel": "^1.6.67",
     "@computesdk/boat": "^1.0.29",
     "@computesdk/boxlite": "^1.0.10",
@@ -262,7 +262,7 @@
     "@computesdk/namespace": "^1.6.64",
     "@computesdk/northflank": "^1.1.43",
     "@computesdk/notte": "^0.3.46",
-    "@computesdk/novita": "^0.0.40",
+    "@computesdk/novita": "^0.0.45",
     "@computesdk/offstage": "^1.0.13",
     "@computesdk/opencomputer": "^1.0.44",
     "@computesdk/orble": "^1.0.17",
@@ -290,25 +290,25 @@
     "@computesdk/upstash": "^0.3.56",
     "@computesdk/vercel": "^1.7.77",
     "@daytona/sdk": "^2.4.0",
-    "@electric-sql/pglite": "^0.5.17",
+    "@electric-sql/pglite": "^0.6.4",
     "@google-cloud/storage": "^9.0.0",
     "@nodeops-createos/sandbox": "^0.8.5",
     "@northflank/js-client": "^0.13.0",
     "@storagesdk/adapters": "^0.13.0",
     "@storagesdk/core": "^0.5.0",
-    "@superserve/sdk": "^0.13.0",
+    "@superserve/sdk": "^0.15.0",
     "@tenkicloud/sandbox": "^1.9.0",
     "@tigrisdata/storage": "^3.26.0",
-    "@vercel/blob": "^2.9.0",
-    "@vercel/sandbox": "^4.1.0",
+    "@vercel/blob": "^3.0.1",
+    "@vercel/sandbox": "^5.4.1",
     "computesdk": "^4.1.25",
     "disk": "^1.15.1",
     "dotenv": "^18.0.10",
     "e2b": "^2.67.1",
     "fflate": "^0.8.3",
     "gravixlayer": "^0.1.62",
-    "microsandbox": "^0.7.16",
-    "modal": "^0.11.2",
+    "microsandbox": "^0.8.7",
+    "modal": "^0.12.1",
     "novita-sandbox": "^2.1.5",
     "p-limit": "^7.3.3",
     "pg": "^8.23.1",
@@ -316,7 +316,7 @@
     "playwright-native-core": "npm:playwright-core@1.60.0",
     "sandbox0": "^0.10.8",
     "sql.js": "^1.17.0",
-    "tensorlake": "0.5.165"
+    "tensorlake": "0.6.6"
   },
   "devDependencies": {
     "@changesets/cli": "^2.31.1",
@@ -330,7 +330,7 @@
   "pnpm": {
     "overrides": {
       "gravixlayer": "^0.1.62",
-      "@tensorlakeai/tensorlake": "0.5.165",
+      "@tensorlakeai/tensorlake": "0.6.6",
       "ink>es-toolkit": "1.53.0"
     }
   }
